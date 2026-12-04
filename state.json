@@ -21718,7 +21718,7 @@
       "location": "Lahti"
     }
   ],
-  "checkedAt": "2026-12-04T05:40:44.859Z",
+  "checkedAt": "2026-12-04T14:16:29.953Z",
   "failures": [
     "Ahvenanmaa/residence_work: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Varaa uusi aika' }) to be visible\n",
     "Ahvenanmaa/residence_family: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Varaa uusi aika' }) to be visible\n",
