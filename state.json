@@ -23575,7 +23575,7 @@
       "location": "Tampere"
     }
   ],
-  "checkedAt": "2026-12-20T19:41:20.253Z",
+  "checkedAt": "2026-12-20T22:56:24.150Z",
   "failures": [
     "Ahvenanmaa/residence_work: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Varaa uusi aika' }) to be visible\n",
     "Ahvenanmaa/residence_family: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Varaa uusi aika' }) to be visible\n",
