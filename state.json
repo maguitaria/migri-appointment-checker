@@ -19686,7 +19686,7 @@
       "location": "Lappeenranta"
     }
   ],
-  "checkedAt": "2027-01-01T04:09:16.465Z",
+  "checkedAt": "2027-01-01T12:40:48.889Z",
   "failures": [
     "Ahvenanmaa/residence_work: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Varaa uusi aika' }) to be visible\n",
     "Ahvenanmaa/residence_family: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Varaa uusi aika' }) to be visible\n",
